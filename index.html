@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Warung Nasi Bu Anik</title>
   <link rel="icon" type="image/jpeg" href="favicon.jpg">
+
+  <link rel="manifest" href="manifest.json">
+
+  <script>
+    if("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js"),then(() => {
+      console.log("service Worker aktif")
+  }).catch(err => {
+      console.eror("Service Worker gagal")
+  })
+    }
+  </script>
   <style>
     body { 
         margin:0; 
@@ -263,9 +275,9 @@
         <p><b>Rp15.000 – Rp22.000</b></p>
       </div>
       <div class="card">
-        <img src="3.jpg" alt="Nasi Kuning">
+        <img src="2.jpg" alt="Nasi Kuning">
         <h3>Nasi Kuning</h3>
-        <p>Nasi gurih kunyit dengan lauk pilihan.</p>
+        <p>Nasi gurih kunyit dengan lauk yang gurih.</p>
         <p><b>Rp15.000 – Rp25.000</b></p>
       </div>
     </div>
